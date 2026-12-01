@@ -14,6 +14,17 @@ O FechaFácil reúne esse fluxo em uma aplicação: o usuário registra as movim
 
 O projeto também está relacionado à **ODS 8 — Trabalho Decente e Crescimento Econômico**, por explorar o uso da tecnologia como apoio a uma atividade comum no comércio.
 
+## Demonstração
+
+### Dashboard
+![Dashboard do FechaFácil](docs/images/dashboard.png)
+
+### Movimentações
+![Movimentações do FechaFácil](docs/images/movimentacoes.png)
+
+### Fechamento de caixa
+![Fechamento de caixa do FechaFácil](docs/images/fechamento.png)
+
 ## Funcionalidades
 
 - Cadastro e gerenciamento de caixas.
